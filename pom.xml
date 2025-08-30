@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+<!--    full domain name of the organisation-->
+    <groupId>org.example</groupId>
+<!--    the name of the artifact(anything that is developed throughout the development process-->
+    <artifactId>maven_build_system</artifactId>
+<!--    version of the artifact-->
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+<!--        the source code will be written in this version-->
+        <maven.compiler.source>24</maven.compiler.source>
+<!--        version that the project is compiled for-->
+        <maven.compiler.target>24</maven.compiler.target>
+<!--        source text encoding-->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+<!--    block for build settings-->
+<!--    plugins should be connected locally because it reduces the build time and keeps it locally-->
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>3.13.0</version>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+</project>
